@@ -1,0 +1,16 @@
+{
+  "description" : "Tell Claude Code it is running in a Batty Pane, and which one.",
+  "hooks" : {
+    "SessionStart" : [
+      {
+        "hooks" : [
+          {
+            "command" : "'batty' agent context",
+            "timeout" : 10,
+            "type" : "command"
+          }
+        ]
+      }
+    ]
+  }
+}

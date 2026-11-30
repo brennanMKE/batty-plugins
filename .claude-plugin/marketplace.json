@@ -1,0 +1,15 @@
+{
+  "description" : "Batty's Claude Code plugin: the batty-cli skill, the batty mcp server and a SessionStart hook.",
+  "name" : "batty-plugins",
+  "owner" : {
+    "name" : "Batty",
+    "url" : "https://batty.sstools.co"
+  },
+  "plugins" : [
+    {
+      "description" : "Drive the Batty terminal multiplexer: the batty-cli skill and the `batty mcp` server.",
+      "name" : "batty",
+      "source" : "./batty"
+    }
+  ]
+}

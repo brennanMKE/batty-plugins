@@ -1,0 +1,8 @@
+{
+  "author" : {
+    "name" : "Batty"
+  },
+  "description" : "Drive the Batty terminal multiplexer: the batty-cli skill and the `batty mcp` server.",
+  "name" : "batty",
+  "version" : "1.5.0"
+}
